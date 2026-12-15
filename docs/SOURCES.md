@@ -6,8 +6,8 @@ This register distinguishes self-reported material from external context. A clai
 
 - `https://javierponz.technoir.cloud` — previous personal site; supports self-reported biography, location, Apple timeline, studies and project links. Limitation: self-reported.
 - `https://nouscandidate.technoir.cloud` — previous personal application; supports self-reported interest in Hermes Agent, MCP, memory and workflows. Limitation: self-reported and application-context material.
-- `https://github.com/ponzgpt/personal-site` — previous public source repository.
-- `https://github.com/ponzgpt/nous-open-application` — previous public source repository.
+- `https://github.com/javierponz/personal-site` — previous public source repository.
+- `https://github.com/javierponz/nous-open-application` — previous public source repository.
 
 ## Design reference
 

@@ -11,10 +11,10 @@ export const shared = {
   email: 'jponz@proton.me',
   discord: 'sudotechnoir',
   cv: '/javier-ponz-cv.pdf',
-  github: 'https://github.com/ponzgpt',
+  github: 'https://github.com/javierponz',
   x: 'https://x.com/sudotechnoir',
   linkedin: 'https://www.linkedin.com/in/javierponz',
-  repo: 'https://github.com/ponzgpt/javier-ponz-site',
+  repo: 'https://github.com/javierponz/javier-ponz-site',
   mdib: 'https://mdib.technoir.cloud',
   newsletter: 'https://machinesdoitbetter.beehiiv.com',
   // the five Beehiiv issues: titles are Spanish in both languages
@@ -153,7 +153,7 @@ const en = {
       ['<svg class="glyph" role="img" aria-label="e slash lambda" viewBox="0 0 56 32"><path d="M3.5 21 L15.5 21 C16 15.5 12.5 13.5 9.5 14 C5.5 14.5 3 18 3.5 22 C4 25.5 8 27.5 11 26.5 C13 26 14.5 25 15.5 23.5"/><path d="M21.5 29 L30.5 6.5"/><path d="M35 6.5 C39 7 41 10 43.5 16 C45.5 21 48 25 51 27.5"/><path d="M44 17 C42 21 39 25 35.5 27.5"/></svg>', 'More capable technology, sooner, in more people\'s hands. I would rather help build it than wait for it.'],
       ['The polymath beats the expert', 'I bet on range. Agents can supply narrow expertise on demand; what stays scarce is knowing what to ask for and how fields connect. I read across neuroscience, economics, history and hardware, and most of my ideas come from the joins.']
     ],
-    made: '<b>How this was made:</b> built from plain English through my current AI stack and workflow. If I can, so can you: <a href="https://github.com/ponzgpt/javier-ponz-site" target="_blank" rel="noreferrer">the source is on GitHub</a>.',
+    made: '<b>How this was made:</b> built from plain English through my current AI stack and workflow. If I can, so can you: <a href="https://github.com/javierponz/javier-ponz-site" target="_blank" rel="noreferrer">the source is on GitHub</a>.',
     earlier: 'Earlier versions of this page:',
     versions: [['v1', '/v/v1/'], ['v2', '/v/v2/'], ['v3', '/v/v3/'], ['v4', '/v/v4/'], ['v5', '/v/v5/']]
   },
@@ -285,7 +285,7 @@ const es = {
       ['<svg class="glyph" role="img" aria-label="e barra lambda" viewBox="0 0 56 32"><path d="M3.5 21 L15.5 21 C16 15.5 12.5 13.5 9.5 14 C5.5 14.5 3 18 3.5 22 C4 25.5 8 27.5 11 26.5 C13 26 14.5 25 15.5 23.5"/><path d="M21.5 29 L30.5 6.5"/><path d="M35 6.5 C39 7 41 10 43.5 16 C45.5 21 48 25 51 27.5"/><path d="M44 17 C42 21 39 25 35.5 27.5"/></svg>', 'Tecnología más capaz, antes y en manos de más gente. Prefiero ayudar a construirla que quedarme esperándola.'],
       ['El polímata gana al experto', 'Apuesto por saber de muchas cosas. Los agentes te dan conocimiento especializado cuando lo necesitas; lo que sigue escaseando es saber qué pedir y cómo se conectan los campos. Leo de neurociencia, economía, historia y hardware, y la mayoría de mis ideas salen de donde se tocan.']
     ],
-    made: '<b>Cómo está hecha:</b> a partir de instrucciones en inglés llano, con el stack y el flujo de trabajo de IA que uso ahora. Si yo puedo, tú también: <a href="https://github.com/ponzgpt/javier-ponz-site" target="_blank" rel="noreferrer">el código está en GitHub</a>.',
+    made: '<b>Cómo está hecha:</b> a partir de instrucciones en inglés llano, con el stack y el flujo de trabajo de IA que uso ahora. Si yo puedo, tú también: <a href="https://github.com/javierponz/javier-ponz-site" target="_blank" rel="noreferrer">el código está en GitHub</a>.',
     earlier: 'Versiones anteriores de esta página:',
     versions: [['v1', '/v/v1/'], ['v2', '/v/v2/es/'], ['v3', '/v/v3/es/'], ['v4', '/v/v4/'], ['v5', '/v/v5/']]
   },

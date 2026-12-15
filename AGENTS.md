@@ -7,7 +7,7 @@ Javier Ponz's personal site: one repair-notebook page, real pages in English (`/
 - Deploy: `./scripts/deploy.sh`
 
 ## Non-negotiables
-1. Publish only claims backed by primary evidence (ledger: private repo `ponzgpt/javier-ponz-site-internal`); never claim senior engineering experience, enterprise clients, production work for third parties, official Nous employment or visa sponsorship without it.
+1. Publish only claims backed by primary evidence (ledger: private repo `javierponz/javier-ponz-site-internal`); never claim senior engineering experience, enterprise clients, production work for third parties, official Nous employment or visa sponsorship without it.
 2. The CV PDF (`npm run cv:pdf`, from `src/data/cv.mjs`) is English-only on purpose: one canonical document to forward. Nothing on the site imports `cv.mjs`.
 3. EN/ES parity: every visible and accessible string lives in `src/data/copy.mjs` under both `en` and `es`; `scripts/check-site.mjs` (run by `npm run build`) fails on a missing key or empty value. Never hard-code prose in the markup or script.
 4. Themes are tokens with the three-state contract: values on bare `:root` (light), redefined under `prefers-color-scheme: dark` guarded by `:root:not([data-theme="light"])`, and again under `:root[data-theme="dark"]`. Sketches read colours from the tokens; never write a colour in script.

@@ -13,13 +13,13 @@ const me = { target: '_blank', rel: 'me noreferrer' };
 const forScript = JSON.stringify({ ui: t.ui, work: { review: w.review } }).replace(/</g, '\\u003c');
 const shown = shared.issues.slice(0, 3), teased = shared.issues.slice(3, 5);
 const plugins = [
-  ['Psychopomp', w.psychopomp, 18, 'https://github.com/ponzgpt/psychopomp', 'https://github.com/NousResearch/hermes-agent/pull/152559', '#152559'],
-  ['Sabbath', w.sabbath, 13, 'https://github.com/ponzgpt/sabbath', 'https://github.com/NousResearch/hermes-agent/pull/152560', '#152560']
+  ['Psychopomp', w.psychopomp, 18, 'https://github.com/javierponz/psychopomp', 'https://github.com/NousResearch/hermes-agent/pull/152559', '#152559'],
+  ['Sabbath', w.sabbath, 13, 'https://github.com/javierponz/sabbath', 'https://github.com/NousResearch/hermes-agent/pull/152560', '#152560']
 ] as const;
 const cards = [
-  ['Neuronara', w.neuronara, 'https://neuronara.technoir.cloud', 'https://github.com/ponzgpt/neuronara', 'nn'],
-  ['Post-Labor Wiki', w.plw, 'https://post-labor-wiki.technoir.cloud', 'https://github.com/ponzgpt/post-labor-wiki', 'plw'],
-  ['ASI Rush', w.asiRush, 'https://asi-rush.technoir.cloud', 'https://github.com/ponzgpt/asi-rush', 'asi']
+  ['Neuronara', w.neuronara, 'https://neuronara.technoir.cloud', 'https://github.com/javierponz/neuronara', 'nn'],
+  ['Post-Labor Wiki', w.plw, 'https://post-labor-wiki.technoir.cloud', 'https://github.com/javierponz/post-labor-wiki', 'plw'],
+  ['ASI Rush', w.asiRush, 'https://asi-rush.technoir.cloud', 'https://github.com/javierponz/asi-rush', 'asi']
 ] as const;
 ---
 <script type="application/json" id="nb-copy" is:inline set:html={forScript}></script>
@@ -51,7 +51,7 @@ const cards = [
       <nav class="tabs links" aria-label={t.ui.linksNav} data-tabs>
         <svg class="ov" aria-hidden="true"></svg>
         <button class="tab" type="button" data-copy={shared.email} data-done={c.email.done} data-sel={c.email.sel} aria-label={c.email.aria}><b>{c.email.name}</b><small>{shared.email}</small></button>
-        <a class="tab" href={shared.github} {...me}><b>GitHub</b><small>ponzgpt</small></a>
+        <a class="tab" href={shared.github} {...me}><b>GitHub</b><small>javierponz</small></a>
         <a class="tab" href={shared.cv} target="_blank" hreflang={lang === 'es' ? 'en' : undefined} type="application/pdf"><b>CV</b><small>{c.cvSmall}</small></a>
         <a class="tab" href={shared.x} {...me}><b>X</b><small>@sudotechnoir</small></a>
         <a class="tab" href={shared.linkedin} {...me}><b>LinkedIn</b><small>javierponz</small></a>
@@ -139,7 +139,7 @@ const cards = [
         </article>
       ))}
     </div>
-    <p class="more">{w.more} <a href={shared.github} {...ext}>github.com/ponzgpt →</a></p>
+    <p class="more">{w.more} <a href={shared.github} {...ext}>github.com/javierponz →</a></p>
   </div>
 </section>
 

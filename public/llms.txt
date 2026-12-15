@@ -20,7 +20,7 @@ official catalog, and he is building Machines Do It Better.
 - Email: jponz@proton.me
 - Site: https://javierponz.technoir.cloud/ (English) and https://javierponz.technoir.cloud/es/ (Spanish)
 - CV (PDF, English only): https://javierponz.technoir.cloud/javier-ponz-cv.pdf
-- GitHub: https://github.com/ponzgpt
+- GitHub: https://github.com/javierponz
 - X: https://x.com/sudotechnoir (@sudotechnoir)
 - LinkedIn: https://www.linkedin.com/in/javierponz
 - Discord: sudotechnoir
@@ -67,14 +67,14 @@ https://machinesdoitbetter.beehiiv.com
   once a week Hermes says goodnight, pauses its own scheduled jobs and sets
   work aside, then sends one gentle digest. Hermes Agent is built by Nous
   Research; his part is using it and building plugins for it.
-  https://github.com/ponzgpt/psychopomp · https://github.com/ponzgpt/sabbath
+  https://github.com/javierponz/psychopomp · https://github.com/javierponz/sabbath
 - Neuronara, https://neuronara.technoir.cloud (in use): a deterministic,
   no-LLM reference search over the standards of clinical neurophysiology, with
   a bring-your-own-AI handoff, built for his partner, a clinical
-  neurophysiologist. https://github.com/ponzgpt/neuronara
+  neurophysiologist. https://github.com/javierponz/neuronara
 - ASI Rush, https://asi-rush.technoir.cloud (live): a browser clicker about the
-  real race to AI. https://github.com/ponzgpt/asi-rush
-- More on GitHub: https://github.com/ponzgpt
+  real race to AI. https://github.com/javierponz/asi-rush
+- More on GitHub: https://github.com/javierponz
 
 ## Writing
 
@@ -113,4 +113,4 @@ technology, sooner, in more people's hands); the polymath beats the expert.
 
 One page in two languages, real pages rather than a browser-side swap: / is
 English, /es/ is Spanish. Built from plain English through his current AI stack
-and workflow; the source is at https://github.com/ponzgpt/javier-ponz-site.
+and workflow; the source is at https://github.com/javierponz/javier-ponz-site.

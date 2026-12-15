@@ -14,7 +14,7 @@ export const person = {
   contact: [
     { value: 'jponz@proton.me', href: 'mailto:jponz@proton.me' },
     { value: 'javierponz.technoir.cloud', href: 'https://javierponz.technoir.cloud/' },
-    { value: 'github.com/ponzgpt', href: 'https://github.com/ponzgpt' },
+    { value: 'github.com/javierponz', href: 'https://github.com/javierponz' },
     { value: 'linkedin.com/in/javierponz', href: 'https://www.linkedin.com/in/javierponz' },
     { value: 'x.com/sudotechnoir', href: 'https://x.com/sudotechnoir' },
     { value: 'Discord sudotechnoir' }
@@ -77,8 +77,8 @@ export const work = [
     title: 'Psychopomp and Sabbath',
     body: 'Hermes Agent plugins, both merged into the official Hermes plugin catalog on 11 November 2026 after maintainer review; 31 tests between them.',
     links: [
-      { value: 'github.com/ponzgpt/psychopomp', href: 'https://github.com/ponzgpt/psychopomp' },
-      { value: 'github.com/ponzgpt/sabbath', href: 'https://github.com/ponzgpt/sabbath' }
+      { value: 'github.com/javierponz/psychopomp', href: 'https://github.com/javierponz/psychopomp' },
+      { value: 'github.com/javierponz/sabbath', href: 'https://github.com/javierponz/sabbath' }
     ]
   },
   {
