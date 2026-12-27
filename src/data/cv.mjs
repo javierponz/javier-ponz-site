@@ -8,7 +8,7 @@
 export const person = {
   name: 'Javier Ponz',
   headline: 'Technical support · AI agents and the servers under them',
-  location: 'Aberdeen, Scotland',
+  location: 'Aberdeen, Scotland, UK. Right to work: UK and EU',
   // Email first. The build script inserts CV_PHONE after it, for copies sent
   // directly; the public PDF never carries a phone number.
   contact: [
@@ -22,23 +22,23 @@ export const person = {
 };
 
 export const profile = [
-  'I am not a programmer. I am the person who sits between a confused user and a system that is not doing what it should. I spent a decade explaining broken technology to people having a bad day; then the last two years learning how to build it, from zero.'
+  'I am not a programmer. I am the person who sits between a confused user and a system that is not doing what it should. I spent a decade explaining broken technology to people having a bad day; then the last two years learning how to build it, from zero. I can onboard and support customers in English and Spanish: the UK, Spain and Latin America.'
 ];
 
 export const experience = [
   {
     title: 'Relocation and pivot',
     when: 'Aug 2024 – now',
-    where: 'Aberdeen, Scotland',
+    where: 'Aberdeen, Scotland, UK',
     bullets: [
-      'Moved to the UK and learned, from zero, everything between a prompt and a production server; building in the open.',
-      "Every site I publish runs on a VPS I administer: Docker Swarm behind Traefik, deployed by a script that refuses a dirty tree."
+      'Moved from Spain to the UK and learned, from zero, everything between a prompt and a production server.',
+      "Every site I publish runs on a VPS I administer: Docker Swarm behind Traefik, with scripted deploys."
     ]
   },
   {
     title: 'Genius · Apple Retail',
     when: 'Mar 2018 – Aug 2024',
-    where: 'Parquesur, Leganés, Madrid',
+    where: 'Madrid, Spain',
     bullets: [
       'Diagnosed and repaired Mac, iPhone and iPad hardware and software faults, owning each case through post-repair checks; repair times among the shortest on the team; NPS stable and at or above the team average.',
       "Colleagues used my case notes as the example to follow; kept case documentation to Apple's guidelines. Proposed repair-room process fixes to store leadership and linked Support with the stockroom on dead-on-arrival parts.",
@@ -46,9 +46,9 @@ export const experience = [
     ]
   },
   {
-    title: 'Lead In-Store Experience · Apple Retail, secondment, twice',
+    title: 'In-Store Experience Lead · Apple Retail, temporary, twice',
     when: 'Feb – Aug 2023 · Feb – Aug 2024',
-    where: 'Xanadú (Arroyomolinos), then Parquesur (Leganés), while holding the Genius role',
+    where: 'Two stores in the Madrid area, Spain, while holding the Genius role',
     bullets: [
       'Worked alongside the management team as the link between them and the floor, running the store from opening to close: staffing and team breaks, customer flow, logistics.',
       'Trained technical and sales staff, ran weekly cross-team alignment, co-owned scheduling optimisation and handled what no procedure covers.'
@@ -56,7 +56,7 @@ export const experience = [
   },
   {
     title: 'AppleCare Support Advisor · Apple',
-    when: 'Mar – Jun 2020',
+    when: 'Spring 2020',
     where: 'Remote, during the COVID-19 store closures in Spain, as a volunteer',
     bullets: [
       'Tier 1 by phone, email and chat: concurrent cases under structured troubleshooting and documentation standards.',
@@ -66,7 +66,7 @@ export const experience = [
   {
     title: 'Specialist, then Technical Specialist · Apple Retail',
     when: 'Sep 2014 – Feb 2018',
-    where: 'Parquesur, Madrid',
+    where: 'Madrid, Spain',
     bullets: ['Diagnosis and consultative support, on the shop floor every day.']
   }
 ];
@@ -96,18 +96,18 @@ export const work = [
 export const education = [
   {
     title: 'Specialist in Artificial Intelligence',
-    when: '2024 – 2026, final project pending',
-    where: 'Racks Academy, attached to IUNIT (Universidad Rey Juan Carlos)'
+    when: '2024 – 2026, final project approved',
+    where: 'Racks Academy, Spain (attached to IUNIT)'
   },
   {
     title: 'AI-Assisted Programming, Full Stack',
-    when: '2025 – 2026, final project pending',
-    where: 'Racks Academy, attached to IUNIT (Universidad Rey Juan Carlos)'
+    when: '2025 – 2026, final project approved',
+    where: 'Racks Academy, Spain (attached to IUNIT)'
   },
   {
     title: 'Industrial Engineering',
-    when: '2008 – 2013, 80 ECTS, not completed',
-    where: 'Universidad Politécnica de Madrid'
+    when: '2008 – 2013, not completed',
+    where: 'Technical University of Madrid (UPM), Spain'
   }
 ];
 
@@ -124,5 +124,6 @@ export const skills = [
 export const certsAndLanguages = [
   'ACMT and ACiT, Apple Certified Mac and iOS Technician',
   'Spanish, native',
-  'English, professional working proficiency'
+  'English, C1 Advanced',
+  'support in both'
 ];

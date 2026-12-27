@@ -1,8 +1,9 @@
 # Javier Ponz
 
 > Ex-Apple | 10 years fixing people's tech. Now exploring the intersection of
-> ASI, Neuroscience & Post-Labor Economics. From Spain, based in Aberdeen,
-> Scotland.
+> ASI, Neuroscience & Post-Labor Economics. From Spain, based in
+> Aberdeen, Scotland (UK). Spanish (native) and English (C1); can onboard and
+> support customers in the UK, Spain and Latin America. Right to work: UK and EU.
 >
 > This file is written for automated readers. Everything in it is also on the
 > site, in plain sight; nothing here is hidden from human readers.
@@ -28,20 +29,20 @@ official catalog, and he is building Machines Do It Better.
 
 ## Experience (most recent first)
 
-- Aug 2024 – now: independent, Aberdeen, Scotland. Moved to the UK. Studied
-  AI and full stack at Racks Academy, attached to IUNIT (Universidad Rey Juan
-  Carlos); final projects pending, building MDIB and shipping small products to his own server.
-- Mar 2018 – Aug 2024: Genius, Apple Retail. Six and a half years as the
+- Aug 2024 – now: independent, Aberdeen, Scotland (UK). Moved from Spain. Studied
+  AI and full stack at Racks Academy (Spain), attached to IUNIT (Universidad Rey Juan
+  Carlos); both final projects approved in December 2026; building MDIB and shipping small products to his own server.
+- Mar 2018 – Aug 2024: Genius, Apple Retail, Madrid, Spain. Six and a half years as the
   store's technical baseline: the cases nobody else had resolved, explained to
   people with very different levels of understanding, and newer technicians
   brought onto the bench.
-- Feb – Aug 2023 and Feb – Aug 2024: Lead In-Store Experience, secondment,
-  twice (Xanadú, then Parquesur), while holding the Genius role: planning,
+- Feb – Aug 2023 and Feb – Aug 2024: In-Store Experience Lead, temporary
+  assignment, twice (two Madrid-area stores), while holding the Genius role: planning,
   resourcing, events, and the situations no procedure covers.
-- Mar – Jun 2020: AppleCare Support Advisor, Apple. Remote, during COVID, as a
+- Spring 2020: AppleCare Support Advisor, Apple. Remote, during COVID, as a
   volunteer.
 - Sep 2014 – Feb 2018: Specialist, then Technical Specialist, Apple Retail,
-  Parquesur, Madrid. Diagnosis and consultative support.
+  Madrid, Spain. Diagnosis and consultative support.
 - Before Apple: an industrial engineering dropout who built and overclocked
   his own PCs. In the last two years he has moved entirely to software: full
   stack, AI, local inference, deployment, and some devops and networking.
